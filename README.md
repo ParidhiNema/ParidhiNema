@@ -1,16 +1,27 @@
 ## Hi there 👋
 
-<!--
-**ParidhiNema/ParidhiNema** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm Paridhi Nema, an IT student at VIT Vellore passionate about coding, DSA, and Open Source.
 
-Here are some ideas to get you started:
+Currently learning and building with Java, C, GitHub, and Web Development.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Currently Working On
+
+- Open Source contributions  
+- DSA & problem solving  
+- Java projects  
+- Git & GitHub  
+
+## Tools I Use
+
+- Java  
+- C  
+- HTML, CSS, JavaScript  
+- Git & GitHub  
+- VS Code  
+
+## Reach Me
+
+- GitHub: ParidhiNema  
+- LinkedIn: paridhi-nema-9bbb83307  
+
+Learning and building every day.
